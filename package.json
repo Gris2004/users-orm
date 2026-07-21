@@ -4,7 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "watch-build": "tsc --watch",
+    "watch-run": "nodemon dist/app.js",
+    "run": "node dist/app.js"
   },
   "repository": {
     "type": "git",
@@ -16,5 +20,18 @@
   "bugs": {
     "url": "https://github.com/Gris2004/users-orm/issues"
   },
-  "homepage": "https://github.com/Gris2004/users-orm#readme"
+  "homepage": "https://github.com/Gris2004/users-orm#readme",
+  "dependencies": {
+    "@types/mysql2": "github:types/mysql2",
+    "express": "^5.2.1",
+    "mysql2": "^3.23.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.1",
+    "@types/nodemon": "^3.1.1",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
 }
