@@ -7,8 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc",
     "watch-build": "tsc --watch",
-    "watch-run": "nodemon dist/app.js",
-    "run": "node dist/app.js"
+    "watch-run": "nodemon dist/src/app.js",
+    "run": "node dist/src/app.js"
   },
   "repository": {
     "type": "git",
@@ -22,14 +22,12 @@
   },
   "homepage": "https://github.com/Gris2004/users-orm#readme",
   "dependencies": {
-    "@types/mysql2": "github:types/mysql2",
     "express": "^5.2.1",
     "mysql2": "^3.23.1"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.1.1",
-    "@types/nodemon": "^3.1.1",
     "dotenv": "^17.4.2",
     "nodemon": "^3.1.14",
     "prisma": "^7.9.0",

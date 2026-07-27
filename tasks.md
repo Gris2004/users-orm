@@ -1,12 +1,12 @@
-- create user interface
-    - name user: string - unique
-    - email user: string -unique
+X- create user interface
+    X- name user: string - unique
+    X- email user: string -unique
 
-- create orm
+X- create orm
 - connect with mysql
 
 X- install dependencies
-- create API
+X- create API
 
 - create user service
     - create user
