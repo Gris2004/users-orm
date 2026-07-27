@@ -29,4 +29,4 @@ X- create API
     - get user by id
     - delete user by id
 
-- configure virtual env and example env 
+X- configure virtual env and example env 

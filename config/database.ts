@@ -1,5 +1,5 @@
 import mysql from 'mysql2/promise';
-import { PrismaClient } from "@prisma/client";
+import { PrismaClient } from "../generated/prisma/client.js";
 import dotenv from 'dotenv';
 
 dotenv.config();
