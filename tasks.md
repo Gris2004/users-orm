@@ -3,7 +3,7 @@ X- create user interface
     X- email user: string -unique
 
 X- create orm
-- connect with mysql
+X- connect with mysql
 
 X- install dependencies
 X- create API
